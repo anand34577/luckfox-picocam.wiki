@@ -50,6 +50,7 @@ Back to the stock firmware at any time: `sh /oem/picocam/uninstall.sh && reboot`
 | [Install guide](Install-Guide) | Flashing, connecting, installing, first start, updating |
 | [User guide](User-Guide) | Every page of the web portal with pictures |
 | [Connecting other software](Connecting-Other-Software) | VLC, NVRs, Frigate, Home Assistant, alerts, the API |
+| [EdgeAI server API](https://github.com/anand34577/luckfox-picocam/blob/main/docs/API.md) | REST + webhooks for faces, people, vehicles and plates, with images (OpenAPI spec included) |
 | [AI models](AI-Models) | The ready-made models, adding your own |
 | [Boards](Supported-Boards) | Which boards, flash types, what is verified |
 | [FAQ](FAQ) | Short answers |

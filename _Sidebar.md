@@ -11,7 +11,10 @@
 
 **Going further**
 
+* [Rules and Automation](Rules-and-Automation)
 * [Connecting Other Software](Connecting-Other-Software)
+* [Relay, WebRTC and QUIC](Relay-WebRTC-and-QUIC)
+* [How It Works](How-It-Works)
 * [AI Models](AI-Models)
 * [Supported Boards](Supported-Boards)
 
